@@ -1602,11 +1602,20 @@
                 }
             ]
         },
+        "semanticTokenTypes": [
+            {
+                "id": "leanSorryLike",
+                "description": "Sorry-like keywords, such as `sorry`, `admit`, `stop` and `#exit`."
+            }
+        ],
         "semanticTokenScopes": [
             {
                 "scopes": {
                     "keyword": [
                         "keyword.other"
+                    ],
+                    "leanSorryLike": [
+                        "invalid.illegal.lean4"
                     ]
                 }
             }
